@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.12.5"
+  version: "0.13.0"
   python_check_max: "3.14"
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/p/pyjsg/pyjsg-${{ version }}.tar.gz
-  sha256: 7796cde0ce22bf2459f5601c1a2e2cfdcba782855867e8b185364e4be964ae6b
+  sha256: 837105e5029048c039b245a163f165aa35141b3223e6c56e522bcac9354aeece
 
 build:
   number: 0
